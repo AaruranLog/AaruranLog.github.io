@@ -1,17 +1,11 @@
-## Hello, World
+## About Me
 
-### Who am I?
+My name is Aaruran Loganathan. 
 
-My name is Aaruran Loganathan. I'm currently a graduate student at the University of Waterloo.
 
-This website showcases some of my GitHub profile.
-I hope you enjoy your time here.
+[Blog](blog.md)
 
-### Places to Visit
-
-[Grades](https://aaruranlog.github.io/grades)
-
-[Projects](https://aaruranlog.github.io/projects)
+[Projects](projects.md)
 
 [LinkedIn](https://www.linkedin.com/in/aaruran-log/)
 
