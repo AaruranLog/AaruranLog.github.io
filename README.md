@@ -2,9 +2,6 @@
 
 My name is Aaruran Loganathan. 
 
-This website showcases some of my GitHub profile.
-
-[Grades](grades.md)
 
 [Blog](blog.md)
 
